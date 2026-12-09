@@ -139,102 +139,75 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 ### 5.1 Jalur yang dipilih
 
-`<isi: A (narasumber) atau B (transaksi)>`
+ A (narasumber)
 
 ### 5.2 Sumber dan izin
 
-`<isi: dari mana data didapat, kapan secara relatif (misalnya PTS−4), bagaimana caranya, izin yang diberikan>`
+ Data diperoleh melalui wawancara tatap muka dengan pemilik dan pihak yang terlibat dalam operasional UMKM 89 Toko Kosmetik. Wawancara dilakukan pada periode PTS. Data dikumpulkan melalui pertanyaan mengenai proses penjualan, pencatatan stok, dan pengelolaan barang. Narasumber memberikan izin secara lisan untuk menggunakan informasi sebagai bahan pengerjaan tugas.
 
-### 5.3A Narasumber (hapus bagian ini kalau memakai Jalur B)
+### 5.3A Narasumber 
 
 #### N1
 
 | | |
 |---|---|
-| Peran | `<isi: misalnya pemilik, karyawan, pelanggan tetap>` |
-| Hubungan dengan kasus | `<isi: jenis usahanya dan kenapa relevan dengan kasusmu>` |
-| Cara dan lama | `<isi: tatap muka / telepon / chat, berapa menit>` |
-| Izin | `<isi: ya (lisan) / ya (tertulis di chat)>` |
+| Peran | Pemilik toko kosmetik dan skincare |
+| Hubungan dengan kasus | Pemilik usaha kosmetik dan skincare di area Pasar Perumnas (sekitar 4 tahun), mengalami langsung selisih stok saat opname |
+| Cara dan lama |  tatap muka sekitar 10 menit|
+| Izin |  ya (lisan) |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | Barang masuk dan keluar dicatat di mana? | Campur buku tulis, nota supplier, dan ingatan. Barang keluar belum terpotong otomatis per item. |
+| 2 | Kapan stok opname dilakukan dan berapa lama? | Sebulan sekali, sekali hitung sekitar 4 sampai 6 jam, kadang dibagi dua hari. |
+| 3 | Kapan terakhir ada selisih stok dan berapa besarnya? | Sekitar dua minggu lalu, sekitar 14 unit campur-campur, harga modal sekitar Rp420.000. |
+| 4 | Barang apa yang paling sering selisih dan apa penyebabnya? | Produk bibir serta mata & alis. Ukurannya kecil, terselip di display, sering dites pembeli, dan kadang tidak sempat tercatat saat ramai. |
+| 5 | Bagaimana harga modal dicatat dan apakah pernah berubah? | Di buku nota atau foto nota. Berubah tiap pembelian karena harga distributor, ongkir, atau promo dan bonus dari supplier. |
 
-Kutipan langsung: "`<isi>`"
+Kutipan langsung: "barang keluar lebih banyak terpantau dari sisa pajangan dan rekap transaksi harian, belum semuanya terpotong otomatis per item"
 
 #### N2
 
 | | |
 |---|---|
-| Peran | `<isi>` |
-| Hubungan dengan kasus | `<isi>` |
-| Cara dan lama | `<isi>` |
-| Izin | `<isi>` |
+| Peran | Karyawan jaga toko |
+| Hubungan dengan kasus | Karyawan toko kosmetik dan skincare yang melayani pembeli, mencatat barang keluar, dan ikut stok opname |
+| Cara dan lama |  tatap muka sekitar 8 menit |
+| Izin | ya (lisan) |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | Saat jam ramai, bagaimana barang keluar dicatat? | Pembeli dilayani dulu, rekap belakangan, sehingga kadang item kecil kelewat dicatat. |
+| 2 | Pernahkah catatan tidak sesuai barang fisik dan apa penyebabnya? | Sering, terutama saat opname. Pembeli memegang banyak shade, barang kecil terselip ke rak lain atau lupa tercatat saat buru-buru. |
+| 3 | Bagaimana proses opname dan bagian apa yang paling merepotkan? | Hitung fisik per rak atau kategori lalu dicocokkan dengan catatan. Paling merepotkan produk bibir serta mata & alis (kecil, warna mirip, sering bergeser), 4 sampai 6 jam, kadang dua hari. |
+| 4 | Apa yang dilakukan pada barang rusak atau mendekati kedaluwarsa? | Dipisahkan ke kotak khusus di belakang dan dilaporkan ke pemilik. |
+| 5 | Apa yang dilakukan jika barang jualan terbuka atau terpakai tanpa sengaja? | Dicatat terpisah agar tidak dihitung sebagai stok jual normal. |
 
-Kutipan langsung: "`<isi>`"
+Kutipan langsung: "kalau di jam ramai pasar, seringnya langsung layani pembeli dulu dan rekapnya belakangan"
 
 #### N3
 
 | | |
 |---|---|
-| Peran | `<isi>` |
-| Hubungan dengan kasus | `<isi>` |
-| Cara dan lama | `<isi>` |
-| Izin | `<isi>` |
+| Peran | Pelanggan toko |
+| Hubungan dengan kasus | Pembeli toko kosmetik dan skincare yang bergantung pada kepastian stok varian |
+| Cara dan lama |  tatap muka sekitar 5 menit|
+| Izin |  ya (lisan) |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | Seberapa sering belanja dan apa yang biasa dibeli? | Sebulan sekali atau dua kali, biasanya skincare dan perlengkapan wajah (facial wash, kapas, micellar water), kadang produk bibir atau mata & alis. |
+| 2 | Pernahkah mencari barang yang dikira ada ternyata habis? | Pernah beberapa kali, terutama shade tertentu produk bibir atau skincare yang banyak dicari. Di rak masih tampak celah atau varian mirip, tetapi stok varian itu sudah habis. |
+| 3 | Bagaimana mengetahui stok atau varian yang tersedia? | Melihat langsung ke rak sambil bertanya ke penjaga atau pemilik, kadang lewat chat. |
+| 4 | Pernahkah harga di kasir berbeda dari perkiraan? | Jarang berbeda jauh, selisih sedikit saat harga grosir atau eceran berubah. |
+| 5 | Bagaimana penanganan barang yang mendekati kedaluwarsa di toko? | Tanggal kedaluwarsa di kemasan terlihat jelas, barang yang mendekati kedaluwarsa atau kemasannya kurang bagus dipisahkan. |
 
-Kutipan langsung: "`<isi>`"
-
-### 5.3B Transaksi (hapus bagian ini kalau memakai Jalur A)
-
-Ganti judul kolom sesuai kasusmu. Minimal 5 kolom; tambah kolom kalau perlu.
-
-| Kode | `<kolom 1>` | `<kolom 2>` | `<kolom 3>` | `<kolom 4>` | `<kolom 5>` |
-|---|---|---|---|---|---|
-| T01 | | | | | |
-| T02 | | | | | |
-| T03 | | | | | |
-| T04 | | | | | |
-| T05 | | | | | |
-| T06 | | | | | |
-| T07 | | | | | |
-| T08 | | | | | |
-| T09 | | | | | |
-| T10 | | | | | |
-| T11 | | | | | |
-| T12 | | | | | |
-| T13 | | | | | |
-| T14 | | | | | |
-| T15 | | | | | |
-| T16 | | | | | |
-| T17 | | | | | |
-| T18 | | | | | |
-| T19 | | | | | |
-| T20 | | | | | |
+Kutipan langsung: "pas ditanyakan ternyata stok varian tersebut sudah habis"
 
 ### 5.4 Temuan awal
 
 | Kode | Temuan | Bukti |
 |---|---|---|
-| TA1 | `<isi>` | `<isi: kode N atau T>` |
-| TA2 | `<isi>` | `<isi>` |
-| TA3 | `<isi>` | `<isi>` |
+| TA1 | Pencatatan stok masih campur buku tulis, nota supplier, dan ingatan, dan barang keluar belum terpotong otomatis per item, sehingga catatan sering tidak sama dengan stok fisik | N1, N2 |
+| TA2 | Selisih stok paling sering pada produk bibir serta mata & alis karena kecil, terselip, sering dites pembeli, dan tidak sempat dicatat saat ramai. Selisih terakhir sekitar 14 unit dengan modal sekitar Rp420.000 | N1, N2 |
+| TA3 | Selisih baru ketahuan saat opname manual sebulan sekali (4 sampai 6 jam, kadang dua hari), dan pembeli pernah menemui varian habis padahal di rak masih terlihat celah atau varian mirip | N1, N2, N3 |
