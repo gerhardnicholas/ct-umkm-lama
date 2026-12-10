@@ -96,35 +96,37 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 | Kode | Fitur Wajib (sama dengan README bagian 5) |
 |---|---|
-| FW1 | `<isi>` |
-| FW2 | `<isi>` |
-| FW3 | `<isi>` |
+| FW1 | Data barang dan harga modal |
+| FW2 | Catat masuk dan keluar |
+| FW3 | Stok opname dengan hitung fisik |
+| FW4 | Selisih per barang dalam unit dan rupiah |
 
 ### 5.2 Pohon masalah
 
-Ganti label di bawah ini. Tambah node sesuai kebutuhan; jumlah di kerangka ini adalah batas minimum.
-
 ```mermaid
 flowchart TD
-    R["isi: masalah utama dengan kalimatmu"]
-    R --> A["1. isi"]
-    R --> B["2. isi"]
-    R --> C["3. isi"]
-    A --> A1["1.1 isi"]
-    A --> A2["1.2 isi"]
-    A1 --> A11["1.1.1 isi"]
-    B --> B1["2.1 isi"]
-    B --> B2["2.2 isi"]
-    B1 --> B11["2.1.1 isi"]
-    C --> C1["3.1 isi"]
-    C --> C2["3.2 isi"]
-    C1 --> C11["3.1.1 isi"]
+    R["Pemilik toko rugi setiap kali stok opname karena jumlah barang di rak tidak sama dengan catatan, dan ia tidak bisa menelusuri barang apa yang hilang serta berapa rupiah kerugiannya"]
+    R --> A["1. Pencatatan barang masuk dan keluar"]
+    R --> B["2. Hitung fisik saat opname"]
+    R --> C["3. Penelusuran selisih"]
+    A --> A1["1.1 Simpan data barang dan harga modal"]
+    A --> A2["1.2 Catat pergerakan barang"]
+    A1 --> A11["1.1.1 Catat nama barang dan harga modal tiap pembelian (FW1)"]
+    A2 --> A21["1.2.1 Catat barang masuk dan keluar per item (FW2)"]
+    B --> B1["2.1 Hitung barang di rak per kategori"]
+    B --> B2["2.2 Cocokkan hasil hitung dengan catatan"]
+    B1 --> B11["2.1.1 Masukkan jumlah fisik tiap barang (FW3)"]
+    C --> C1["3.1 Cari barang yang jumlahnya tidak cocok"]
+    C --> C2["3.2 Tanyakan penyebab selisih ke karyawan jaga"]
+    C1 --> C11["3.1.1 Hitung selisih per barang dalam unit dan rupiah (FW4)"]
+    classDef fw fill:#e6f4ea,stroke:#1e7d32,color:#000
+    class A11,A21,B11,C11 fw
 ```
 
 ### 5.3 Bukti setiap cabang tingkat 1
 
 | Cabang tingkat 1 | Bukti dari `01` |
 |---|---|
-| 1. `<isi>` | `<isi: kode N atau T, dan kejadiannya>` |
-| 2. `<isi>` | `<isi>` |
-| 3. `<isi>` | `<isi>` |
+| 1. Pencatatan barang masuk dan keluar | N1 no. 1 (campur buku tulis, nota, ingatan; barang keluar belum terpotong otomatis); N2 no. 1 (jam ramai, pembeli dilayani dulu, rekap belakangan) |
+| 2. Hitung fisik saat opname | N1 no. 2 (sebulan sekali, 4 sampai 6 jam); N2 no. 3 (hitung per rak, paling merepotkan produk bibir serta mata & alis) |
+| 3. Penelusuran selisih | N1 no. 3 (14 unit, modal sekitar Rp420.000); N1 no. 4 (barang kecil terselip, dites pembeli, tidak sempat tercatat) | 
