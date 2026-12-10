@@ -128,35 +128,45 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 | Kode | Pola | Hitungan | Bukti | Akibat untuk desain |
 |---|---|---|---|---|
-| P1 | Barang keluar dicatat belakangan atau terlewat saat ramai | 2 dari 3 narasumber | N1 no. 1, N1 no. 4, N2 no. 1, N2 no. 2 | Pencatatan barang keluar harus singkat (satu langkah per item) dan bisa diisi belakangan dengan tanggal (FW2) |
-| P2 | Masalah stok terpusat di produk bibir serta mata & alis | 3 dari 3 narasumber | N1 no. 4, N2 no. 3, N3 no. 2 | Stok dicatat per varian (shade) dan punya kategori, supaya hitung fisik bisa per kategori dan selisih terbesar mudah dilihat |
-| P3 | Selisih baru ketahuan saat hitung fisik berkala | 2 dari 3 narasumber | N1 no. 2, N2 no. 2, N2 no. 3 | Opname harus membandingkan hasil hitung fisik dengan catatan dan langsung menampilkan selisih unit dan rupiah (FW3, FW4) |
+| P1 | Barang keluar dicatat belakangan atau terlewat saat ramai | 2 dari 3 narasumber | N1 no. 1, N1 no. 4, N2 no. 1, N2 no. 2 | Pencatatan barang keluar harus singkat dan bisa diisi belakangan dengan tanggal (FW2) |
+| P2 | Masalah stok terpusat di produk bibir serta mata & alis | 3 dari 3 narasumber | N1 no. 4, N2 no. 3, N3 no. 2 | Stok dicatat per varian dan punya kategori, supaya hitung fisik bisa per kategori (FW1, FW3) |
+| P3 | Selisih baru ketahuan saat hitung fisik berkala | 2 dari 3 narasumber | N1 no. 2, N2 no. 2, N2 no. 3 | Opname membandingkan hitung fisik dengan catatan dan langsung menampilkan selisih unit dan rupiah (FW3, FW4) |
 
 ### Model data
 
-**Entitas 1: Barang**
+```mermaid
+erDiagram
+    BARANG ||--o{ PERGERAKAN : "punya"
+    BARANG {
+        string idBarang PK
+        string nama
+        string kategori
+        int hargaModal
+        int stokSistem
+    }
+    PERGERAKAN {
+        string idGerak PK
+        string idBarang
+        string jenis
+        int jumlah
+        date tanggal
+    }
+```
 
-| Atribut | Tipe | Contoh nilai | Kunci | Dipakai di |
+| Entitas | Atribut | Tipe | Contoh nilai | Dipakai oleh |
 |---|---|---|---|---|
-| idBarang | teks | B-001 | ya | FW1, hubungan ke Pergerakan |
-| nama | teks | Lip tint shade 03 | | FW1, P2 |
-| kategori | teks | bibir | | P2, FW3 |
-| hargaModal | angka (rupiah) | 28000 | | FW1, FW4 |
-| stokSistem | angka | 12 | | FW2, FW4 |
+| BARANG | idBarang (PK) | teks | B-001 | FW1, hubungan ke PERGERAKAN |
+| BARANG | nama | teks | Lip tint shade 03 | FW1, P2 |
+| BARANG | kategori | teks | bibir | P2, FW3 |
+| BARANG | hargaModal | angka (rupiah) | 28000 | FW1, FW4 |
+| BARANG | stokSistem | angka | 12 | FW2, FW4 |
+| PERGERAKAN | idGerak (PK) | teks | G-014 | FW2 |
+| PERGERAKAN | idBarang | teks | B-001 | FW2, hubungan ke BARANG |
+| PERGERAKAN | jenis | teks (masuk, keluar, opname) | keluar | FW2, FW3 |
+| PERGERAKAN | jumlah | angka | 2 | FW2, FW3 (untuk opname: hasil hitung fisik) |
+| PERGERAKAN | tanggal | tanggal | 2026-12-09 | P3, Bonus |
 
-**Entitas 2: Pergerakan**
-
-| Atribut | Tipe | Contoh nilai | Kunci | Dipakai di |
-|---|---|---|---|---|
-| idGerak | teks | G-014 | ya | FW2 |
-| idBarang | teks | B-001 | | FW2, hubungan ke Barang |
-| jenis | teks (masuk, keluar, opname) | keluar | | FW2, FW3 |
-| jumlah | angka | 2 | | FW2, FW3 (untuk opname: jumlah hasil hitung fisik) |
-| tanggal | tanggal | 2026-12-09 | | P3, Bonus |
-
-**Hubungan:** satu Barang punya banyak Pergerakan (satu ke banyak), dihubungkan lewat idBarang.
-
-**Selisih tidak disimpan, dihitung:** selisihUnit = jumlah opname − stokSistem, selisihRupiah = selisihUnit × hargaModal (FW4).
+Satu barang punya banyak pergerakan, dihubungkan lewat idBarang. Selisih tidak disimpan, tapi dihitung: selisihUnit = jumlah opname dikurangi stokSistem, selisihRupiah = selisihUnit dikali hargaModal (FW4).
 
 ### Hal yang sengaja diabaikan
 
@@ -164,4 +174,4 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 |---|---|---|
 | 1 | Barang rusak, mendekati kedaluwarsa, dan barang terbuka atau terpakai (N2 no. 4 dan 5, N3 no. 5) | Sudah dipisahkan dan dicatat terpisah oleh toko, bukan penyebab utama selisih stok jual |
 | 2 | Harga jual, harga grosir atau eceran, dan kasir (N3 no. 4) | Kasus ini soal selisih stok dan modal, bukan penjualan |
-| 3 | Rincian harga modal (ongkir, promo, bonus supplier, N1 no. 5) | Harga modal disimpan sebagai satu angka per barang supaya selisih rupiah mudah dihitung |
+| 3 | Rincian harga modal seperti ongkir, promo, dan bonus supplier (N1 no. 5) | Harga modal disimpan sebagai satu angka per barang supaya selisih rupiah mudah dihitung |
