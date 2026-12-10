@@ -124,48 +124,44 @@ Isi tabel `JENIS_PEKERJAAN`: `BAT` ganti baterai 0, `TLI` ganti tali 0, `KCA` ga
 
 Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang diperiksa dosen. Jangan menghapus judul ini dan jangan menambah bagian baru sesudahnya.
 
-### 5.1 Pola
+### Pola dari data
 
-| Kode | Pola | Hitungan ("x dari y") | Bukti | Akibat untuk desain |
+| Kode | Pola | Hitungan | Bukti | Akibat untuk desain |
 |---|---|---|---|---|
-| P1 | `<isi>` | `<isi>` | `<isi: kode N atau T>` | `<isi: FW, atribut, atau aturan>` |
-| P2 | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| P3 | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
+| P1 | Barang keluar dicatat belakangan atau terlewat saat ramai | 2 dari 3 narasumber | N1 no. 1, N1 no. 4, N2 no. 1, N2 no. 2 | Pencatatan barang keluar harus singkat (satu langkah per item) dan bisa diisi belakangan dengan tanggal (FW2) |
+| P2 | Masalah stok terpusat di produk bibir serta mata & alis | 3 dari 3 narasumber | N1 no. 4, N2 no. 3, N3 no. 2 | Stok dicatat per varian (shade) dan punya kategori, supaya hitung fisik bisa per kategori dan selisih terbesar mudah dilihat |
+| P3 | Selisih baru ketahuan saat hitung fisik berkala | 2 dari 3 narasumber | N1 no. 2, N2 no. 2, N2 no. 3 | Opname harus membandingkan hasil hitung fisik dengan catatan dan langsung menampilkan selisih unit dan rupiah (FW3, FW4) |
 
-### 5.2 Model data
+### Model data
 
-Diagram (dianjurkan). Ganti nama entitas dan atribut:
+**Entitas 1: Barang**
 
-```mermaid
-erDiagram
-    ENTITAS_A ||--o{ ENTITAS_B : "isi hubungan"
-    ENTITAS_A {
-        string kodeA PK
-        string atribut2
-        int atribut3
-    }
-    ENTITAS_B {
-        string kodeB PK
-        string kodeA
-        date atribut3
-    }
-```
-
-Hubungan antarentitas (satu kalimat): `<isi>`
-
-| Entitas | Atribut | Tipe | Contoh nilai | Dipakai oleh |
+| Atribut | Tipe | Contoh nilai | Kunci | Dipakai di |
 |---|---|---|---|---|
-| `<isi>` | `<isi>` (PK) | `<isi>` | `<isi>` | `<isi: FW, Bonus, atau pola>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` (PK) | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
+| idBarang | teks | B-001 | ya | FW1, hubungan ke Pergerakan |
+| nama | teks | Lip tint shade 03 | | FW1, P2 |
+| kategori | teks | bibir | | P2, FW3 |
+| hargaModal | angka (rupiah) | 28000 | | FW1, FW4 |
+| stokSistem | angka | 12 | | FW2, FW4 |
 
-### 5.3 Yang sengaja diabaikan
+**Entitas 2: Pergerakan**
 
-| Hal | Alasan (tunjuk data, pola, atau FW) |
-|---|---|
-| `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` |
+| Atribut | Tipe | Contoh nilai | Kunci | Dipakai di |
+|---|---|---|---|---|
+| idGerak | teks | G-014 | ya | FW2 |
+| idBarang | teks | B-001 | | FW2, hubungan ke Barang |
+| jenis | teks (masuk, keluar, opname) | keluar | | FW2, FW3 |
+| jumlah | angka | 2 | | FW2, FW3 (untuk opname: jumlah hasil hitung fisik) |
+| tanggal | tanggal | 2026-12-09 | | P3, Bonus |
+
+**Hubungan:** satu Barang punya banyak Pergerakan (satu ke banyak), dihubungkan lewat idBarang.
+
+**Selisih tidak disimpan, dihitung:** selisihUnit = jumlah opname − stokSistem, selisihRupiah = selisihUnit × hargaModal (FW4).
+
+### Hal yang sengaja diabaikan
+
+| No | Diabaikan | Alasan |
+|---|---|---|
+| 1 | Barang rusak, mendekati kedaluwarsa, dan barang terbuka atau terpakai (N2 no. 4 dan 5, N3 no. 5) | Sudah dipisahkan dan dicatat terpisah oleh toko, bukan penyebab utama selisih stok jual |
+| 2 | Harga jual, harga grosir atau eceran, dan kasir (N3 no. 4) | Kasus ini soal selisih stok dan modal, bukan penjualan |
+| 3 | Rincian harga modal (ongkir, promo, bonus supplier, N1 no. 5) | Harga modal disimpan sebagai satu angka per barang supaya selisih rupiah mudah dihitung |
