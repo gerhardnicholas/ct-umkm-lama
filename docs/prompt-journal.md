@@ -146,7 +146,7 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 | Fase | Jumlah entri | Kesalahan AI dikoreksi (kode entri) | Pilar CT yang tercakup |
 |---|---|---|---|
-| PTS | 5 | J01, J03, J04, J05 | Evaluation, Pattern Recognition |
+| PTS | 5 | J01, J03, J04, J05  | Evaluation, Pattern Recognition |
 | PAS | `<isi>` | `<isi>` | `<isi>` |
 
 ### Fase PTS
@@ -155,77 +155,77 @@ Salin blok di bawah ini untuk setiap entri. Nomori berurutan (J01, J02, dan sete
 
 #### J01 · Penilaian isian d1 dari foto yang tidak lengkap
 
-*Tanggal:* 2026-12-09, minggu PTS-4
+**Tanggal:** 2026-12-09, minggu PTS-4
 
-*Tujuan:* Mengecek apakah isian docs/01-data-lapangan.md sudah sesuai kasus 89.
+**Tujuan:** Mengecek apakah isian docs/01-data-lapangan.md sudah sesuai kasus 89.
 
-*Prompt:*
+**Prompt:**
 
 > (tool AI: Claude) itu udah sesuai blm
 
-*Ringkasan jawaban AI:* AI menilai isian belum sepenuhnya sesuai karena narasumber yang terlihat hanya pelanggan, padahal masalah kasus ada di sisi pemilik. AI menyarankan menambah narasumber pemilik atau penjaga toko.
+**Ringkasan jawaban AI:** AI menilai isian belum sepenuhnya sesuai karena narasumber yang terlihat hanya pelanggan, padahal masalah kasus ada di sisi pemilik. AI menyarankan menambah narasumber pemilik atau penjaga toko.
 
-*Penilaian saya:* kurang
+**Penilaian saya:** kurang
 
-*Koreksi & alasan:* AI menilai dari foto yang hanya memperlihatkan N3 (pelanggan). Isian sebenarnya sudah memuat N1 (pemilik) dan N2 (karyawan jaga). Bukti: file isian yang saya unggah sesudahnya berisi N1 sampai N3, dan AI lalu menilainya sudah sesuai. Dipakai di docs/01-data-lapangan.md, commit a400aba.
+**Koreksi & alasan:** AI menilai dari foto yang hanya memperlihatkan N3 (pelanggan). Isian sebenarnya sudah memuat N1 (pemilik) dan N2 (karyawan jaga). Bukti: file isian yang saya unggah sesudahnya berisi N1 sampai N3, dan AI lalu menilainya sudah sesuai. Dipakai di docs/01-data-lapangan.md, commit a400aba.
 
-*Pilar CT:* Evaluation
+**Pilar CT:** Evaluation
 
 #### J02 · Draf temuan awal TA1 sampai TA3
 
-*Tanggal:* 2026-12-09, minggu PTS-4
+**Tanggal:** 2026-12-09, minggu PTS-4
 
-*Tujuan:* Menyusun draf bagian 5.4 Temuan awal di docs/01-data-lapangan.md.
+**Tujuan:** Menyusun draf bagian 5.4 Temuan awal di docs/01-data-lapangan.md.
 
-*Prompt:*
+**Prompt:**
 
 > (tool AI: Claude) inii [+ foto layar bagian 5.4 yang masih kosong]
 
-*Ringkasan jawaban AI:* AI menyusun tiga temuan. TA1: pencatatan stok campur dan barang keluar belum terpotong otomatis. TA2: selisih paling sering di produk bibir serta mata & alis, contohnya 14 unit senilai Rp420.000. TA3: selisih baru ketahuan saat opname bulanan, dan pembeli pernah menemui varian habis. Tiap temuan diberi kode bukti N1 sampai N3.
+**Ringkasan jawaban AI:** AI menyusun tiga temuan. TA1: pencatatan stok campur dan barang keluar belum terpotong otomatis. TA2: selisih paling sering di produk bibir serta mata & alis, contohnya 14 unit senilai Rp420.000. TA3: selisih baru ketahuan saat opname bulanan, dan pembeli pernah menemui varian habis. Tiap temuan diberi kode bukti N1 sampai N3.
 
-*Penilaian saya:* benar
+**Penilaian saya:** benar
 
-*Koreksi & alasan:* Saya mencocokkan tiap temuan dengan jawaban narasumber: TA1 dengan N1 no. 1 dan N2 no. 1, TA2 dengan N1 no. 3 dan 4, TA3 dengan N1 no. 2 dan N3 no. 2. Semuanya sesuai, jadi tidak ada koreksi. Dipakai di bagian 5.4, commit a400aba.
+**Koreksi & alasan:** Saya mencocokkan tiap temuan dengan jawaban narasumber: TA1 dengan N1 no. 1 dan N2 no. 1, TA2 dengan N1 no. 3 dan 4, TA3 dengan N1 no. 2 dan N3 no. 2. Semuanya sesuai, jadi tidak ada koreksi. Dipakai di bagian 5.4, commit a400aba.
 
-*Pilar CT:* Pattern Recognition
+**Pilar CT:** Pattern Recognition
 
 #### J03 · Salah baca judul bagian narasumber
 
-*Tanggal:* 2026-12-09, minggu PTS-4
+**Tanggal:** 2026-12-09, minggu PTS-4
 
-*Tujuan:* Mengecek isi docs/01-data-lapangan.md dari foto layar.
+**Tujuan:** Mengecek isi docs/01-data-lapangan.md dari foto layar.
 
-*Prompt:*
+**Prompt:**
 
 > (tool AI: Claude) [foto layar VS Code d1, tanpa teks]
 
-*Ringkasan jawaban AI:* AI menyebut bagian narasumber sebagai 5.2A dan mengira bagian Transaksi ada di 5.2B.
+**Ringkasan jawaban AI:** AI menyebut bagian narasumber sebagai 5.2A dan mengira bagian Transaksi ada di 5.2B.
 
-*Penilaian saya:* salah
+**Penilaian saya:** salah
 
-*Koreksi & alasan:* Judul sebenarnya 5.3A. Foto pertama buram sehingga angkanya terbaca keliru. Bukti: foto yang lebih jelas di baris 148 bertuliskan "### 5.3A Narasumber (hapus bagian ini kalau memakai Jalur B)". Dipakai di docs/01-data-lapangan.md, commit a400aba.
+**Koreksi & alasan:** Judul sebenarnya 5.3A. Foto pertama buram sehingga angkanya terbaca keliru. Bukti: foto yang lebih jelas di baris 148 bertuliskan "### 5.3A Narasumber (hapus bagian ini kalau memakai Jalur B)". Dipakai di docs/01-data-lapangan.md, commit a400aba.
 
-*Pilar CT:* Evaluation
+**Pilar CT:** Evaluation
 
 #### J04 · Saran mengisi tabel Transaksi
 
-*Tanggal:* 2026-12-09, minggu PTS-4
+**Tanggal:** 2026-12-09, minggu PTS-4
 
-*Tujuan:* Mencari tahu bagian apa lagi yang harus dikerjakan di d1.
+**Tujuan:** Mencari tahu bagian apa lagi yang harus dikerjakan di d1.
 
-*Prompt:*
+**Prompt:**
 
 > (tool AI: Claude) bantuin kerjain ini umkm 89 kosmetik itu gua udh bagian data wawancara [+ lampiran PDF panduan dan daftar kasus]
 
-*Ringkasan jawaban AI:* AI menyarankan mengisi tabel Transaksi dengan sembilan kolom dan lima sampai delapan baris data. AI menganggap bagian itu masih harus dikerjakan.
+**Ringkasan jawaban AI:** AI menyarankan mengisi tabel Transaksi dengan sembilan kolom dan lima sampai delapan baris data. AI menganggap bagian itu masih harus dikerjakan.
 
-*Penilaian saya:* salah
+**Penilaian saya:** salah
 
-*Koreksi & alasan:* Tabel Transaksi adalah Jalur B, sedangkan saya memakai Jalur A (narasumber). Bukti: baris 208 bertuliskan "### 5.3B Transaksi (hapus bagian ini kalau memakai Jalur A)", dan README bagian 3 menyuruh memilih satu jalur. Dipakai: bagian 5.3B saya hapus di docs/01-data-lapangan.md, commit a400aba.
+**Koreksi & alasan:** Tabel Transaksi adalah Jalur B, sedangkan saya memakai Jalur A (narasumber). Bukti: baris 208 bertuliskan "### 5.3B Transaksi (hapus bagian ini kalau memakai Jalur A)", dan README bagian 3 menyuruh memilih satu jalur. Dipakai: bagian 5.3B saya hapus di docs/01-data-lapangan.md, commit a400aba.
 
-*Pilar CT:* Evaluation
+**Pilar CT:** Evaluation
 
-#### J05 · Cek sisa tanda isi di README sebelum commit
+#### J05 · Klaim sisa tanda isi harus nol di README
 
 **Tanggal:** 2026-12-09, minggu PTS-4
 
@@ -235,11 +235,11 @@ Salin blok di bawah ini untuk setiap entri. Nomori berurutan (J01, J02, dan sete
 
 > (tool AI: Claude) [foto layar README bagian 2 dan 3, tanpa teks]
 
-**Ringkasan jawaban AI:** AI menyuruh mencari `<isi` dengan Ctrl+F dan memastikan hasilnya nol di bagian 1 sampai 3, sedangkan sisa di bagian 4 boleh tetap.
+**Ringkasan jawaban AI:** AI menyuruh mencari tanda isi dengan Ctrl+F dan menyatakan README siap di-commit kalau hasilnya nol.
 
-**Penilaian saya:** benar
+**Penilaian saya:** salah
 
-**Koreksi & alasan:** Tidak ada koreksi. Saya cocokkan dengan README bagian 9 (Daftar minimum): hanya bagian 1, 2, 3, 5, dan 11 yang wajib bersih, dan bagian 4 (Tautan) baru diisi saat PAS. Dipakai di README.md bagian 4 (sisa tanda isi sengaja dibiarkan).
+**Koreksi & alasan:** README bagian 4 (Tautan) sengaja masih berisi tanda isi untuk link live dan video, jadi hasil pencarian tidak mungkin nol. Bukti: README baris 47 dan 48, dan Daftar minimum baris 165 hanya mensyaratkan bagian 1, 2, 3, 5, dan 11 bersih. Dipakai: bagian 4 saya biarkan di commit "isi identitas dan kasus di README".
 
 **Pilar CT:** Evaluation
 
