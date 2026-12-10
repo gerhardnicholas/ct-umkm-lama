@@ -1,4 +1,4 @@
-# `<isi: nama UMKM>`: `<isi: judul singkat solusi, misalnya "Tiket Servis Digital">`
+# Toko Kosmetik dan Skincare: Stok Opname Digital
 
 > [!IMPORTANT]
 > **Isi saat kickoff, lalu jadikan commit pertama kamu.** Bagian yang wajib terisi di commit pertama: **1. Identitas**, **2. Kasus**, dan **3. Data lapangan** (kolom "Rencana" saja). Hapus setiap teks `<isi: ...>` seutuhnya (termasuk tanda `< >`), lalu tulis isianmu sendiri di tempatnya. Bagian lain diisi bertahap sesuai minggu di **Timeline**.
@@ -11,9 +11,9 @@ Repo ini harus **Public** dengan nama `ct-umkm-<NIM>`, supaya dosen bisa membuka
 
 | | |
 |---|---|
-| NIM | `<isi: NIM>` |
-| Nama panggilan (opsional) | `<isi: boleh dikosongkan>` |
-| Repo | `https://github.com/<isi: username>/ct-umkm-<isi: NIM>` |
+| NIM | 23120110022 |
+| Nama panggilan (opsional) | |
+| Repo | https://github.com/gerhardnicholas/ct-umkm-23120110022 |
 
 ## 2. Kasus
 
@@ -21,26 +21,24 @@ Salin dari bank studi kasus, lalu tulis ulang masalahnya dengan kalimatmu sendir
 
 | | |
 |---|---|
-| Nomor kasus | `<isi: nomor>` |
-| Jenis UMKM | `<isi: jenis UMKM dari bank kasus>` |
-| Kelompok kasus | `<isi: misalnya Antrean & status order>` |
-| Masalah utama (bank kasus) | `<isi: salin persis>` |
-| Masalah utama (kalimatku) | `<isi: satu kalimat yang menyebut siapa yang rugi dan kapan masalah itu terjadi>` |
-| Tantangan Bonus | `<isi: salin dari bank kasus>` |
+| Nomor kasus | 89 |
+| Jenis UMKM | Toko kosmetik dan skincare |
+| Kelompok kasus | Stok & inventori |
+| Masalah utama (bank kasus) | Barang kecil bernilai tinggi sering selisih saat dihitung, pemilik tidak tahu barang mana yang hilang dan berapa rupiah |
+| Masalah utama (kalimatku) | Pemilik toko rugi setiap kali stok opname karena jumlah barang di rak tidak sama dengan catatan, dan ia tidak bisa menelusuri barang apa yang hilang serta berapa rupiah kerugiannya. |
+| Tantangan Bonus | Saran jadwal opname per barang dari seberapa sering barang itu selisih |
 
 ## 3. Data lapangan: rencana dan realisasi
 
 Pilih satu jalur: **minimal 3 narasumber** atau **minimal 20 data transaksi**. Detail dan contoh ada di [`docs/01-data-lapangan.md`](docs/01-data-lapangan.md).
 
-Jalur yang saya pilih: `<isi: narasumber / transaksi>`
+Jalur yang saya pilih: narasumber 
 
 | Kode | Siapa (peran, tanpa nama) | Hubungan dengan kasus | Rencana (cara, minggu) | Realisasi |
 |---|---|---|---|---|
-| N1 | `<isi: misalnya pemilik usaha laundry dekat kampus>` | `<isi: UMKM sejenis kasus saya>` | `<isi: tatap muka, PTS−4>` | `<isi: belum / selesai, lihat docs/01>` |
-| N2 | `<isi: peran>` | `<isi: hubungan>` | `<isi: rencana>` | `<isi: realisasi>` |
-| N3 | `<isi: peran>` | `<isi: hubungan>` | `<isi: rencana>` | `<isi: realisasi>` |
-
-Kalau memilih jalur transaksi, isi satu baris saja: kode `T`, sumber catatan (misalnya buku nota pemilik), rencana pengambilan, realisasi.
+| N1 | Pemilik toko kosmetik dan skincare | Mengalami langsung selisih stok saat opname | tatap muka, minggu wawancara| selesai, lihat docs/01 |
+| N2 | Karyawan jaga toko | Melayani pembeli, mencatat barang keluar, dan ikut opname | tatap muka, minggu wawancara | selesai, lihat docs/01 |
+| N3 | Pelanggan toko | Pembeli yang bergantung pada kepastian stok varian | tatap muka, minggu wawancara | selesai, lihat docs/01 |
 
 ## 4. Tautan
 
@@ -69,16 +67,13 @@ Salin Fitur Wajib dari bank kasus **apa adanya**: setiap butir yang dipisah koma
 
 Status: **Belum** · **Sedang dikerjakan** · **Selesai** (berjalan di link live) · **Teruji** (lulus kasus uji di `docs/05-testing.md`).
 
-- [ ] **FW1** `<isi: butir pertama Fitur Wajib>` · Status: `Belum` · Kasus uji: `(diisi PAS−2)`
-- [ ] **FW2** `<isi: butir kedua>` · Status: `Belum` · Kasus uji: `(diisi PAS−2)`
-- [ ] **FW3** `<isi: butir ketiga>` · Status: `Belum` · Kasus uji: `(diisi PAS−2)`
-- [ ] **Bonus** `<isi: Tantangan Bonus, opsional>` · Status: `Belum` · Kasus uji: `(diisi PAS−2)`
+- [ ] **FW1** Data barang dan harga modal · Status: `Belum` · Kasus uji: `(diisi PAS-2)`
+- [ ] **FW2** Catat masuk dan keluar · Status: `Belum` · Kasus uji: `(diisi PAS-2)`
+- [ ] **FW3** Stok opname dengan hitung fisik · Status: `Belum` · Kasus uji: `(diisi PAS-2)`
+- [ ] **FW4** Selisih per barang dalam unit dan rupiah · Status: `Belum` · Kasus uji: `(diisi PAS-2)`
+- [ ] **Bonus** Saran jadwal opname per barang dari seberapa sering barang itu selisih · Status: `Belum` · Kasus uji: `(diisi PAS-2)`
 
 Jumlah baris FW mengikuti jumlah butir di bank kasus; tambah atau hapus baris kalau jumlahnya bukan tiga. Tantangan Bonus opsional: menambah nilai PAS sampai 10 poin, dengan nilai akhir PAS maksimal 100. Bonus hanya dihitung kalau semua FW berjalan di link live. Centang kotak `[x]` hanya kalau status sudah **Teruji**, lalu ganti `(diisi PAS−2)` dengan kode kasus ujinya, misalnya `U01, U04`.
-
-Contoh satu baris yang sudah selesai (kasus netral, bukan dari bank kasus). Hapus contoh ini setelah kamu paham formatnya:
-
-- [x] **FW1** Tiket servis bernomor · Status: `Teruji` · Kasus uji: `U01, U06`
 
 ## 6. Cara menjalankan di komputer sendiri
 
